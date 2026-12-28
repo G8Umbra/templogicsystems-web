@@ -81,3 +81,11 @@ html:not(.js) .network-nodes li,.network-static .network-nodes li{position:stati
 .principle,.principle:nth-child(odd){padding:0 0 0 14px;border-left:1px solid var(--line)}
 }
 @media(prefers-reduced-motion:reduce){.network-control{display:none!important}.js .network-nodes li{transition:none}}
+
+/* Clean HVAC edition: one dark background, no traces of prior editions */
+:root{--bg:#050506;--surface:#0a0a0d;--text:#f7f5fa;--muted:#c9c4d4;--bright:#c0aaff;--gold:#c0aaff;--line:#2a2830}
+body,.head,.footer,.hero,.mission,.light,.principles,.cyber-strip{background:#050506!important}
+.field-hero{background:#050506!important}
+.field-hero:before{background:linear-gradient(90deg,#050506 0%,rgba(5,5,6,.88) 55%,rgba(5,5,6,.55) 100%)!important}
+.network-stage,.network-canvas,.network-nodes,.network-control{display:none!important}
+.logo img{filter:none!important}
